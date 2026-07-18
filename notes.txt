@@ -1,0 +1,5 @@
+Notes:
+1. Download and install xampp from link: https://www.apachefriends.org/download.html (if not yet installed)
+2. Create a new folder named HungryPaws in the htdocs folder of xampp.
+3. Clone the repository
+4. Kindly import the hungrypaws.sql to your phpMyAdmin then open one of the login url to access the website.

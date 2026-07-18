@@ -24,7 +24,7 @@ if (isset($_GET['id']) && !empty($_GET['id'])) {
 
             <section role="main" class="content-body content-body-modernmt-0">
                 <header class="page-header page-header-left-inline-breadcrumb">
-                    <h2 class="font-weight-bold text-6">Update Grooming Service</h2>
+                    <h2 class="font-weight-bold text-6">Update Hotel Service</h2>
                 </header>
 
                 <!-- start: page -->
